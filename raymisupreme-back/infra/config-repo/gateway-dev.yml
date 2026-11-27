@@ -2,6 +2,11 @@ spring:
   cloud:
     gateway:
       routes:
+        - id: yasencutipa-notificacion
+          uri: lb://yasencutipa-notificacion-ms
+          predicates:
+            - Path=/api/v1/notificaciones/**
+
         # ===================== MS-ACOPIO =====================
         - id: acopio-artesanos
           uri: lb://ms-acopio

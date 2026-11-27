@@ -69,6 +69,7 @@ public class SecurityConfig {
                         .pathMatchers("/actuator/health", "/actuator/info", "/actuator/prometheus",
                                 "/actuator/metrics", "/fallback/**")
                         .permitAll()
+                        .pathMatchers("/api/v1/notificaciones/**").permitAll()
                         .pathMatchers(
                                 "/ms-acopio/swagger-ui/**", "/ms-acopio/v3/api-docs/**",
                                 "/ms-inventario/swagger-ui/**", "/ms-inventario/v3/api-docs/**",

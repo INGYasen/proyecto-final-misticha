@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: yasencutipa-postgres-notificacion-dev
+    environment:
+      POSTGRES_DB: pagatu_notificacion_db
+      POSTGRES_USER: pagatu
+      POSTGRES_PASSWORD: pagatu
+    ports:
+      - "15437:5432"
+    networks:
+      - ms-net
+
+networks:
+  ms-net:
+    name: ms-net
+    external: true
